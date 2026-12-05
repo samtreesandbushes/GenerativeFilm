@@ -1,5 +1,12 @@
 # Generative film experiments using movie.py</b>
 
+## Invertebrate loops
+
+<a href="insect-loops"><img src="insect-loops/loops/loop-01.gif" width="24%"> <img src="insect-loops/loops/loop-04.gif" width="24%"> <img src="insect-loops/loops/loop-07.gif" width="24%"> <img src="insect-loops/loops/loop-10.gif" width="24%"> <img src="insect-loops/loops/loop-13.gif" width="24%"> <img src="insect-loops/loops/loop-16.gif" width="24%"> <img src="insect-loops/loops/loop-19.gif" width="24%"> <img src="insect-loops/loops/loop-22.gif" width="24%"> <img src="insect-loops/loops/loop-25.gif" width="24%"> <img src="insect-loops/loops/loop-28.gif" width="24%"> <img src="insect-loops/loops/loop-31.gif" width="24%"> <img src="insect-loops/loops/loop-34.gif" width="24%"> <img src="insect-loops/loops/loop-37.gif" width="24%"> <img src="insect-loops/loops/loop-40.gif" width="24%"> <img src="insect-loops/loops/loop-43.gif" width="24%"> <img src="insect-loops/loops/loop-46.gif" width="24%"></a>
+
+Loops of single invertebrates pulled from the generative films: each is a run of consecutive photos of the same animal, so they drift in and out of sync. All 48 are in [`insect-loops/`](insect-loops).
+
+
 --------------------------------------------------------
 
 Generative001.ipynb :
